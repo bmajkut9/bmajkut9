@@ -1,6 +1,6 @@
 - 👋 Welcome! I’m @bmajkut9
-- 👀 I’m interested in nvim and passing my classes
-- 🌱 I’m currently learning C#
+- 👀 I’m interested in language learning tools
+- 🌱 I’m currently learning effective AI usage
 - 📫 How to reach me: bmajkut9@gmail.com
 - 😄 Pronouns: He/him
 
